@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - SneakerGround</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <center><b><header>
+        <h1>SneakerGround</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contact.html">Contáctanos</a></li>
+                <li><a href="registro.html">Registro</a></li>
+            </ul>
+        </nav>
+    </b></center></header>
+    <main>
+        <section id="registro">
+            <h2>Formulario de Registro</h2>
+            <form action="https://formspree.io/f/xeozylew" method="post">
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" ><br>
+
+                <label for="apellido">Apellido:</label><br>
+                <input type="text" id="apellido" name="apellido"><br>
+
+                <label for="direccion">Dirección:</label><br>
+                <input type="text" id="direccion" name="direccion"><br>
+
+                <label>Sexo:</label><br>
+                <input type="radio" id="masculino" name="sexo" value="Masculino" required>
+                <label for="masculino">Masculino</label>
+                <input type="radio" id="femenino" name="sexo" value="Femenino">
+                <label for="femenino">Femenino</label>
+                <input type="radio" id="otros" name="sexo" value="Otros">
+                <label for="otros">Otros</label><br>
+
+                <label for="edad">Edad:</label><br>
+                <select id="edad" name="edad">
+                    <option value="">Seleccione su edad</option>
+                    <script>
+                        for (let i = 1; i <= 100; i++) {
+                            document.write(`<option value="${i}">${i}</option>`);
+                        }
+                    </script>
+                </select><br>
+
+                <label for="fecha">Fecha de nacimiento:</label><br>
+                <input type="date" id="fecha" name="fecha"><br>
+
+                <label for="otros">Otros:</label><br>
+                <input type="text" id="otros" name="otros" placeholder="Información adicional"><br>
+
+                <center><button type="submit">Registrar</button></center>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 SneakerGround - Todos los derechos reservados</p>
+            <p>Síguenos en:
+                <a href="#">Facebook</a> 
+                <a href="#">Instagram</a> 
+                <a href="#">Twitter</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>

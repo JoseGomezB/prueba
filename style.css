@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: gray;
+    height: 100vh;
+}
+h1, h2{
+    color: aqua;
+    font-style: italic;
+}
+.barras{display: none;}
+.desplegable{background: #1e1e1e;}
+ul{
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+}
+ul li{
+    padding: 10px;
+    list-style: none;
+}
+ul li a{
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-size: 1.1rem;
+}
+nav ul li:hover{background: #665f5d;}
+/*solo galeria*/
+img{
+    height: 250px;
+    width: 410px;
+}
+main, footer {
+    padding: 40px 20px;
+    color: white;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    margin: 20px;
+    border-radius: 15px;
+}
+
+#contacto {
+    padding: 40px 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    margin: 20px;
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+}
+
+#contacto h2 {
+    font-size: 2rem;
+    color: cyan;
+    margin-bottom: 10px;
+}
+
+.contact-info p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+}
+.galeria-grid img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+.footer {
+    background-color: #000000b3;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+.footer a {
+    color: cyan;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+#registro {
+    padding: 40px 20px;
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: rgba(0,0,0,0.5); /* fondo semitransparente como main */
+    border-radius: 15px;
+    color: white;
+    text-align: left;
+}
+
+#registro h2 {
+    font-size: 2rem;
+    color: cyan;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#registro form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#registro form input[type="text"],
+#registro form input[type="date"],
+#registro form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid cyan;
+    background-color: rgba(255,255,255,0.1);
+    color: gray;
+}
+
+#registro form input[type="radio"] {
+    margin: 0 5px 0 0;
+}
+
+#registro form button {
+    padding: 10px 20px;
+    background-color: cyan;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#registro form button:hover {
+    background-color: #00bcd4;
+}
+@media (max-width:850px){
+.barras{
+    background-color: #1e1e1e;
+    display: block;
+}
+.desplegable{
+    background: none;
+    transform: translate(-100%);
+    transition: 0.5s;
+    font-size: 1.5rem;
+    width: 100%;
+}
+ul{
+    display: flex;
+    flex-direction: column;
+    height: 50vh;
+}
+a{
+    padding: 0;
+}
+a{
+    font-size: 1.5rem;
+    padding: 20px 0px 20px 20px;
+    display: block;
+    text-align: left;
+}
+.galeria-grid {
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+}
+.galeria-grid img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+.boton_menu{
+    background-image: url("hamburguesa-removebg-preview.png");
+    background-color: #1e1e1e;
+    background-repeat: no-repeat;
+    height: 30px;
+    width: 30px;
+    background-size: 30px 30px;
+    background-position: left;
+}
+button{
+    margin: 5px;
+    border: none;
+    margin: 10px 10px 10px 20px;
+}
+.abrir_menu{
+    background: rgba(30, 30, 30, 0.6);
+    backdrop-filter: blur(2px);
+    transform: translate(0%);
+    width: 50%;
+    transition: 0.5s;
+}
+.colocar_x{
+    background-image: url("x.png");
+    background-color: #1e1e;
+    background-repeat: no-repeat;
+    height: 30px;
+    width: 30px;
+    background-size: 30px 30px;
+    background-position: left;
+}
+#registro {
+    padding: 40px 20px;
+    max-width: 500px;
+    margin: 40px auto;
+    background-color: rgba(0,0,0,0.5); /* fondo semitransparente como main */
+    border-radius: 15px;
+    color: white;
+    text-align: left;
+}
+
+#registro h2 {
+    font-size: 2rem;
+    color: cyan;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#registro form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+#registro form input[type="text"],
+#registro form input[type="date"],
+#registro form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid cyan;
+    background-color: rgba(255,255,255,0.1);
+    color: white;
+}
+
+#registro form input[type="radio"] {
+    margin: 0 5px 0 0;
+}
+
+#registro form button {
+    padding: 10px 20px;
+    background-color: cyan;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#registro form button:hover {
+    background-color: #00bcd4;
+}
+}
+
+@media (max-width: 500px){
+.desplegable{
+    width: 100%;
+    height: 100vh;
+    font-size: 1.6rem;
+}
+}
